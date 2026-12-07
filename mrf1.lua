@@ -5129,15 +5129,15 @@ pcall(function()
                 name = name:sub(1, 3) .. "*****"
             end
             return string.format(
-                "🔥 AUTO FEEDBACK 🔥\n" ..
+                ":-: BOT FEEDBACK :-:\n" ..
                 "============================\n" ..
-                "👤 Name  : %s\n" ..
-                "🏆 Rank  : %s\n" ..
-                "🗺 Match : %s\n" ..
-                "💀 Kill  : %d\n" ..
-                "📅 Date  : %s\n" ..
+                "+ Nama  : %s\n" ..
+                "+ Rank  : %s\n" ..
+                "+ Match : %s\n" ..
+                "+ Kill  : %d\n" ..
+                "+ Date  : %s\n" ..
                 "============================\n" ..
-                "💬 BUY PAKS PM : \n",
+                ":-: BUY PAKS PM : \n@MRGADMIN",
                 name,
                 rankName,
                 tostring(teamMode),
